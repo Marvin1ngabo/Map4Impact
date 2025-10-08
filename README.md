@@ -29,7 +29,7 @@ Map4Impact/
 │   └── processed/           # Cleaned and feature-engineered data ready for analysis
 ├── notebooks/               # Exploratory notebooks and early analyses
 │   └── 01_explore_data.ipynb # Main EDA and feature preparation notebook
-├── src/                     # Production scripts (e.g., model training, utilities)
+├── src/                     # Production scripts (e.g., model training, utilities)(not yet created)
 ├── venv/                    # Local Python virtual environment (ignored by Git)
 └── requirements.txt         # Project dependencies
 ```
